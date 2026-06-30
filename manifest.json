@@ -1,0 +1,10 @@
+{
+  "id": "note-powerline",
+  "name": "Note Powerline",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "A full-width per-note status bar showing Vim mode with colors, word count, note title, and clickable buttons to switch between source, live preview, and reading view.",
+  "author": "patnaik93",
+  "authorUrl": "https://github.com/patnaik93",
+  "isDesktopOnly": false
+}
